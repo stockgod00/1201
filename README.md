@@ -565,8 +565,8 @@
     // 별도 서버 없이 모든 방문자의 순위가 실시간으로 합쳐집니다.
     // 비워두면 자동으로 현재 브라우저(localStorage) 저장 모드로 동작합니다.
     // =====================================================
-    const SUPABASE_URL = '';      // 예: 'https://xxxxxxxxxxxx.supabase.co'
-    const SUPABASE_ANON_KEY = ''; // 예: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'
+    const SUPABASE_URL = 'https://qzctfynrjrgqdrzqnkab.supabase.co';      // 예: 'https://xxxxxxxxxxxx.supabase.co'
+    const SUPABASE_ANON_KEY = 'sb_publishable_MNiz9wudKi7F-9jax1y-tQ_pjYg8-ZU'; // 예: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'
     const SUPABASE_TABLE = 'warren_buffett_rankings';
 
     function isSupabaseConfigured() {
